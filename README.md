@@ -7,7 +7,7 @@ la metà **sinistra** si collega al PC, la destra si collega alla sinistra.
 ## Da dove viene
 - `config/temper.keymap` è la keymap della Hillside (`hshs46.keymap`) riportata sui 36 tasti della Temper:
   stessi layer, comportamenti, macro e combo.
-- Griglia 3x5: le colonne esterne del mignolo della Hillside non ci sono (sulla Hillside erano vuote).
+- Griglia 3x5: le colonne esterne del mignolo della Hillside non ci sono (erano vuote, tranne F2 e F4 nel layer SIMBOLI, spostati come sotto).
 - Pollici sinistri Temper (esterno → interno): `tab_win` (tasto interno alto della Hillside) · `Ctrl` · `schiftnum`.
 - Pollici destri Temper (interno → esterno): `sl 3` (simboli) · `caps_word` · `alt_nav` (tasto interno alto della Hillside).
 - Layer SIMBOLI: `F2` nell'angolo basso sinistro, `F4` nell'angolo alto destro (sulla Hillside erano nelle colonne esterne).
