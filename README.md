@@ -11,6 +11,8 @@ la metà **sinistra** si collega al PC, la destra si collega alla sinistra.
 - Pollici sinistri Temper (esterno → interno): `tab_win` (tasto interno alto della Hillside) · `Ctrl` · `schiftnum`.
 - Pollici destri Temper (interno → esterno): `sl 3` (simboli) · `caps_word` · `alt_nav` (tasto interno alto della Hillside).
 - Layer SIMBOLI: `F2` nell'angolo basso sinistro, `F4` nell'angolo alto destro (sulla Hillside erano nelle colonne esterne).
+- In più rispetto alla Hillside (servono senza dongle), nel layer SIMBOLI: `BT_CLR` (cancella associazione) in alto a sinistra,
+  `BT_SEL 0/1/2` (dispositivi 1-2-3) in alto a destra, `OUT_TOG` (passa tra cavo USB e Bluetooth) sotto `BT_CLR`.
 - Stessa versione di ZMK (`main`) e stessi moduli della Hillside (urob `zmk-auto-layer`, `zmk-leader-key`).
 
 ## Installazione
