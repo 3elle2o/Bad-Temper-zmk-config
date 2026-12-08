@@ -4,18 +4,16 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: urob
       url-base: https://github.com/urob
-    - name: janpfischer
-      url-base: https://github.com/janpfischer
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3
+      revision: main
       import: app/west.yml
     - name: zmk-auto-layer
       remote: urob
-      revision: v0.3
-    - name: zmk-dongle-screen
-      remote: janpfischer
+      revision: main
+    - name: zmk-leader-key
+      remote: urob
       revision: main
   self:
     path: config

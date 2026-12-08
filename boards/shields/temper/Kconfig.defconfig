@@ -1,20 +1,27 @@
-if SHIELD_TEMPER_LEFT || SHIELD_TEMPER_RIGHT || SHIELD_TEMPER_DONGLE
+# Temper senza dongle: la meta' sinistra fa da central (si collega al PC),
+# la destra e' peripheral.
+
+if SHIELD_TEMPER_LEFT
 
 config ZMK_KEYBOARD_NAME
-    default "temper"
+    default "Temper"
 
-config ZMK_SPLIT
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+# Batteria della meta' destra letta dalla sinistra e mostrata anche al PC
+# (sulla Hillside la mostrava lo schermo del dongle)
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
     default y
 
 endif
 
-# SOLO IL DONGLE DEVE ESSERE CENTRAL
-if SHIELD_TEMPER_DONGLE
+if SHIELD_TEMPER_LEFT || SHIELD_TEMPER_RIGHT
 
-config ZMK_SPLIT_BLE_ROLE_CENTRAL
+config ZMK_SPLIT
     default y
-
-config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
-    default 2
 
 endif

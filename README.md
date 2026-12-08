@@ -1,11 +1,20 @@
-# Bad Temper ZMK Config
+# Bad Temper ZMK Config — senza dongle (ramo `senza-dongle`)
 
-This is a ZMK config for the [Bad Temper](https://github.com/essFitt/Bad-Temper). 
+Config ZMK per la [Bad Temper](https://github.com/essFitt/Bad-Temper) che funziona come la mia Hillside
+([zmk-config-hshs](https://github.com/3elle2o/zmk-config-hshs)), ma **senza dongle**:
+la metà **sinistra** si collega al PC, la destra si collega alla sinistra.
 
-Some notes about this config:
-- Four main layers (default, numbers/symbols, navigation, and function)
-- Default layer is Colemak DHm, but there's also a QWERTY layer that can be toggled on
-- Navigation layer has vim-like arrow keys
+## Da dove viene
+- `config/temper.keymap` è la keymap della Hillside (`hshs46.keymap`) riportata sui 36 tasti della Temper:
+  stessi layer, comportamenti, macro e combo.
+- Griglia 3x5: le colonne esterne del mignolo della Hillside non ci sono (sulla Hillside erano vuote).
+- Pollici sinistri Temper (esterno → interno): `tab_win` (tasto interno alto della Hillside) · `Ctrl` · `schiftnum`.
+- Pollici destri Temper (interno → esterno): `sl 3` (simboli) · `caps_word` · `alt_nav` (tasto interno alto della Hillside).
+- Layer SIMBOLI: `F2` nell'angolo basso sinistro, `F4` nell'angolo alto destro (sulla Hillside erano nelle colonne esterne).
+- Stessa versione di ZMK (`main`) e stessi moduli della Hillside (urob `zmk-auto-layer`, `zmk-leader-key`).
 
-![Temper Keymap](keymap_img/temper.svg)
-![Top view](https://github.com/essFitt/Bad-Temper/blob/main/images/IMG_2160.jpg)
+## Installazione
+1. Scarica il firmware dalla scheda **Actions** di GitHub (ultima build del ramo `senza-dongle`).
+2. Su **entrambe** le metà flasha prima `settings_reset`, poi il firmware della metà giusta
+   (`temper_left` a sinistra, `temper_right` a destra).
+3. Accendi le due metà insieme, poi associa al PC la tastiera **Temper** (è la metà sinistra).

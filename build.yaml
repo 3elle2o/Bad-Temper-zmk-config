@@ -1,27 +1,11 @@
-# This file generates the GitHub Actions matrix
-# For simple board + shield combinations, add them
-# to the top level board and shield arrays, for more
-# control, add individual board + shield combinations to
-# the `include` property, e.g:
-#
-# board: [ "nice_nano_v2" ]
-# shield: [ "corne_left", "corne_right" ]
-# include:
-#   - board: bdn9_rev2
-#   - board: nice_nano_v2
-#     shield: reviung41
-#
+# Temper senza dongle: la meta' SINISTRA e' quella che si collega al PC (central),
+# la DESTRA si collega alla sinistra (peripheral).
+# Stessa versione di ZMK e stessi moduli della Hillside (zmk-config-hshs).
 ---
-
 include:
-  - board: nice_nano_v2
-    shield: temper_left 
-  - board: nice_nano_v2
-    shield: temper_right 
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
+    shield: temper_left
+  - board: nice_nano//zmk
+    shield: temper_right
+  - board: nice_nano//zmk
     shield: settings_reset
-  - board: seeeduino_xiao_ble
-    shield: temper_dongle dongle_screen
-  - board: seeeduino_xiao_ble
-    shield: settings_reset
-
