@@ -1,5 +1,7 @@
 # Bad Temper ZMK Config — senza dongle
 
+![Mappa dei tasti con tutti i layer e le combo](keymap_img/temper_mappa.png)
+
 Config ZMK per la [Bad Temper](https://github.com/essFitt/Bad-Temper) che funziona come la mia Hillside
 ([zmk-config-hshs](https://github.com/3elle2o/zmk-config-hshs)), ma **senza dongle**:
 la metà **sinistra** si collega al PC, la destra si collega alla sinistra.
